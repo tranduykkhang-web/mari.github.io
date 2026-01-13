@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Emilia | Links</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(180deg, #001f3f, #003566, #0a9396);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      overflow: hidden;
+    }
+
+    /* hiệu ứng sóng */
+    body::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: url("https://i.imgur.com/8KZbZsU.png");
+      opacity: 0.15;
+      animation: wave 40s linear infinite;
+    }
+
+    @keyframes wave {
+      from { background-position-x: 0; }
+      to { background-position-x: 2000px; }
+    }
+
+    .card {
+      position: relative;
+      z-index: 2;
+      width: 340px;
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(12px);
+      border-radius: 20px;
+      padding: 30px 20px;
+      text-align: center;
+      box-shadow: 0 0 40px rgba(0, 200, 255, 0.35);
+    }
+
+    .avatar {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      border: 3px solid #6ee7ff;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      margin: 0;
+      font-weight: 600;
+      font-size: 24px;
+    }
+
+    .bio {
+      font-size: 14px;
+      opacity: 0.85;
+      margin-bottom: 25px;
+    }
+
+    .link {
+      display: block;
+      text-decoration: none;
+      color: white;
+      padding: 14px;
+      margin: 12px 0;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #00b4d8, #0077b6);
+      box-shadow: 0 0 15px rgba(0,180,216,0.6);
+      transition: 0.25s;
+      font-weight: 500;
+    }
+
+    .link:hover {
+      transform: translateY(-3px) scale(1.03);
+      box-shadow: 0 0 25px rgba(0,230,255,0.9);
+    }
+
+    .footer {
+      margin-top: 18px;
+      font-size: 12px;
+      opacity: 0.6;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <img src="avatar.jpg" class="avatar">
+    <h1>Emilia</h1>
+    <div class="bio">🌊 Ocean soul • Chill vibes</div>
+
+    <a class="link" href="https://facebook.com/">Facebook</a>
+    <a class="link" href="https://instagram.com/">Instagram</a>
+    <a class="link" href="https://tiktok.com/">TikTok</a>
+    <a class="link" href="https://discord.com/">Discord</a>
+
+    <div class="footer">© 2026 • Ocean Theme</div>
+  </div>
+
+</body>
+  </html>
